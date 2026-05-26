@@ -1,0 +1,12 @@
+﻿# 系统
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+*.swp
+*.swo
+
+# Claude Code
+.claude/cache/
+.claude/session-*

@@ -1,0 +1,5 @@
+﻿{
+  "autoLoadSkills": true,
+  "enablePlugins": true,
+  "defaultSkillFolder": ".claude/skills"
+}
